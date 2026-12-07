@@ -22,3 +22,6 @@
 [submodule "submodules/solicamp"]
 	path = submodules/solicamp
 	url = https://github.com/bristinWild/solicamp
+[submodule "submodules/locobrain"]
+	path = submodules/locobrain
+	url = https://github.com/bristinWild/locobrain
