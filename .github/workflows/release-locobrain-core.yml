@@ -1,0 +1,23 @@
+name: Release locobrain_core
+
+# LocoBrain's core module (0.4.0+), from the core/ folder of the locobrain
+# submodule. Release it before the app: the app depends on it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_build:
+        description: "Force build — replace the current published release if it has the same version."
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: ./.github/workflows/_release-module.yml
+    with:
+      module_path: submodules/locobrain/core
+      force_build: ${{ inputs.force_build }}
+    secrets: inherit
