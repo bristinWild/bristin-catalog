@@ -1,0 +1,16 @@
+{
+  "repo": {
+    "timestamp": 1797145725000,
+    "version": 20002,
+    "name": "Forumer archive",
+    "icon": "icon.png",
+    "description": "Older Forumer for Android releases.",
+    "address": "https://apps.bristinborah.com/fdroid/archive"
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [],
+  "packages": {}
+}

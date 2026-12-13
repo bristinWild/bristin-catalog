@@ -1,0 +1,72 @@
+{
+  "repo": {
+    "timestamp": 1797145729000,
+    "version": 20002,
+    "name": "Forumer",
+    "icon": "icon.png",
+    "address": "https://apps.bristinborah.com/fdroid/repo",
+    "description": "Forumer for Android: a private, serverless forum on the Logos network. Built and signed by Bristin Borah from https://github.com/bristinWild/forumer-mobile."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "Bristin Borah",
+      "categories": [
+        "Internet"
+      ],
+      "changelog": "https://github.com/bristinWild/forumer-mobile/releases",
+      "suggestedVersionCode": "17",
+      "issueTracker": "https://github.com/bristinWild/forumer-mobile/issues",
+      "license": "Apache-2.0",
+      "sourceCode": "https://github.com/bristinWild/forumer-mobile",
+      "summary": "Private, serverless forum on the Logos network",
+      "webSite": "https://bristinborah.com",
+      "added": 1797145725000,
+      "packageName": "com.bristinborah.forumer",
+      "lastUpdated": 1797145725000,
+      "localized": {
+        "en-US": {
+          "description": "Forumer is a forum with no server. Posts travel over Logos Delivery, a peer-to-peer messaging network, and every post is signed, so nobody in between can forge or change one. This is the Android app of Forumer, the forum app for Logos Basecamp: the same forum, the same posts, the same accounts.\n\n<b>Accounts that stay with you</b>\n<ul>\n<li>Your account lives only on your phone, encrypted with your password (Argon2id and XChaCha20-Poly1305). There is no sign-up, no email and no account on any server.</li>\n<li>A 24-word recovery phrase brings the account back, on this phone or in Forumer on a desktop.</li>\n<li>Post as a persona, under an alias, or anonymously with a one-time key. Personas can't be linked to each other or to your account. Rotate to a new persona when you want, or get a new one for every post.</li>\n</ul>\n\n<b>Public and private forums</b>\n<ul>\n<li>Read and write in the public forum, organised by #domains you can follow.</li>\n<li>Create private forums and share them with an invite link. Everything in a private forum is sealed with its key, on the network and on your phone.</li>\n<li>Mute personas you'd rather not see. Muting is local: nobody else is affected.</li>\n</ul>\n\n<b>What the phone does and doesn't do</b>\n<ul>\n<li>The phone is a light client of logos.dev: it reads history from store nodes, sends through light push and follows forums through filter. It doesn't relay for others.</li>\n<li>Pictures show as the small previews that travel with each post. Attaching pictures and videos, and opening them full size, is in Forumer on a desktop for now.</li>\n<li>No analytics, no trackers, no Google services. The app asks for network access only.</li>\n<li>Posts in the public forum are public. The logos.dev nodes serving your phone can see its IP address and which forum topics it follows, but not what's inside private forums.</li>\n</ul>\n\nForumer is an independent community project. It is not made by, affiliated with or endorsed by Logos or the Institute of Free Technology.\n",
+          "icon": "icon_7qnV8px0qTFeDfagUFWT375MXV7N2C7M1cj-e7faDic=.png",
+          "name": "Forumer",
+          "summary": "Private, serverless forum on the Logos network",
+          "whatsNew": "First release as Forumer for Android, in step with Forumer 0.3.0 on Logos Testnet v0.4.\n\n\u2022 Forumer accounts: the desktop's vault and 24-word recovery phrase\n\u2022 Private forums with invite links\n\u2022 Persona rotation; one-time keys for anonymous posts\n\u2022 Picture previews (full size on desktop)\n\u2022 Mute, links, copy text, unread replies\n\u2022 Testnet v0.4 store nodes; unsent posts are retried\n\nNew app ID: earlier test builds stay installed separately.\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "com.bristinborah.forumer": [
+      {
+        "added": 1797145725000,
+        "apkName": "Forumer-0.17.0-android-arm64.apk",
+        "hash": "2caf93fd713862760671de9c40fa7645226a6d3d97cf93359abe34bfaf9e61fd",
+        "hashType": "sha256",
+        "minSdkVersion": 28,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "com.bristinborah.forumer",
+        "sig": "7d4f55863ba7243bc8a7d45fc87c5993",
+        "signer": "7e968b452760f7a88d63580184db464cf348437237246898faeeb4474d3333b5",
+        "size": 23247227,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "com.bristinborah.forumer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 17,
+        "versionName": "0.17.0"
+      }
+    ]
+  }
+}

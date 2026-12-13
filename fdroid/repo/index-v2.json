@@ -1,0 +1,94 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Forumer"
+    },
+    "description": {
+      "en-US": "Forumer for Android: a private, serverless forum on the Logos network. Built and signed by Bristin Borah from https://github.com/bristinWild/forumer-mobile."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "6a705752ee20e7bd6bdcce1fe7fe590ccc48c9c5b6f012428d8fb7877b13e611",
+        "size": 33056
+      }
+    },
+    "address": "https://apps.bristinborah.com/fdroid/repo",
+    "timestamp": 1797145729000,
+    "categories": {
+      "Internet": {
+        "name": {
+          "en-US": "Internet"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.bristinborah.forumer": {
+      "metadata": {
+        "added": 1797145725000,
+        "categories": [
+          "Internet"
+        ],
+        "changelog": "https://github.com/bristinWild/forumer-mobile/releases",
+        "issueTracker": "https://github.com/bristinWild/forumer-mobile/issues",
+        "lastUpdated": 1797145725000,
+        "license": "Apache-2.0",
+        "sourceCode": "https://github.com/bristinWild/forumer-mobile",
+        "webSite": "https://bristinborah.com",
+        "authorName": "Bristin Borah",
+        "name": {
+          "en-US": "Forumer"
+        },
+        "summary": {
+          "en-US": "Private, serverless forum on the Logos network"
+        },
+        "description": {
+          "en-US": "Forumer is a forum with no server. Posts travel over Logos Delivery, a peer-to-peer messaging network, and every post is signed, so nobody in between can forge or change one. This is the Android app of Forumer, the forum app for Logos Basecamp: the same forum, the same posts, the same accounts.\n\n<b>Accounts that stay with you</b>\n<ul>\n<li>Your account lives only on your phone, encrypted with your password (Argon2id and XChaCha20-Poly1305). There is no sign-up, no email and no account on any server.</li>\n<li>A 24-word recovery phrase brings the account back, on this phone or in Forumer on a desktop.</li>\n<li>Post as a persona, under an alias, or anonymously with a one-time key. Personas can't be linked to each other or to your account. Rotate to a new persona when you want, or get a new one for every post.</li>\n</ul>\n\n<b>Public and private forums</b>\n<ul>\n<li>Read and write in the public forum, organised by #domains you can follow.</li>\n<li>Create private forums and share them with an invite link. Everything in a private forum is sealed with its key, on the network and on your phone.</li>\n<li>Mute personas you'd rather not see. Muting is local: nobody else is affected.</li>\n</ul>\n\n<b>What the phone does and doesn't do</b>\n<ul>\n<li>The phone is a light client of logos.dev: it reads history from store nodes, sends through light push and follows forums through filter. It doesn't relay for others.</li>\n<li>Pictures show as the small previews that travel with each post. Attaching pictures and videos, and opening them full size, is in Forumer on a desktop for now.</li>\n<li>No analytics, no trackers, no Google services. The app asks for network access only.</li>\n<li>Posts in the public forum are public. The logos.dev nodes serving your phone can see its IP address and which forum topics it follows, but not what's inside private forums.</li>\n</ul>\n\nForumer is an independent community project. It is not made by, affiliated with or endorsed by Logos or the Institute of Free Technology.\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.bristinborah.forumer/en-US/icon_7qnV8px0qTFeDfagUFWT375MXV7N2C7M1cj-e7faDic=.png",
+            "sha256": "eea9d5f29c74a9315e0df6a0505593dfbe4c5d5ecdd82eccd5c8fe7bb7da0e27",
+            "size": 29051
+          }
+        },
+        "preferredSigner": "7e968b452760f7a88d63580184db464cf348437237246898faeeb4474d3333b5"
+      },
+      "versions": {
+        "2caf93fd713862760671de9c40fa7645226a6d3d97cf93359abe34bfaf9e61fd": {
+          "added": 1797145725000,
+          "file": {
+            "name": "/Forumer-0.17.0-android-arm64.apk",
+            "sha256": "2caf93fd713862760671de9c40fa7645226a6d3d97cf93359abe34bfaf9e61fd",
+            "size": 23247227
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.17.0",
+            "versionCode": 17,
+            "usesSdk": {
+              "minSdkVersion": 28,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7e968b452760f7a88d63580184db464cf348437237246898faeeb4474d3333b5"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "com.bristinborah.forumer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
