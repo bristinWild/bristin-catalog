@@ -1,7 +1,9 @@
 name: Pages
 
 # Publishes logos-repo.json (and includes.json, if present) at the catalogue's
-# own web address, so clients can use a short URL instead of the raw GitHub one.
+# own web address, so clients can use a short URL instead of the raw GitHub one,
+# and Forumer's F-Droid repository (fdroid/, made by forumer-mobile's
+# fdroid/publish.sh) at https://apps.bristinborah.com/fdroid/repo.
 
 on:
   push:
@@ -9,6 +11,7 @@ on:
     paths:
       - logos-repo.json
       - includes.json
+      - fdroid/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -35,6 +38,11 @@ jobs:
           mkdir site
           cp logos-repo.json site/
           if [ -f includes.json ]; then cp includes.json site/; fi
+          if [ -d fdroid ]; then
+            cp -R fdroid site/
+            # fdroid update's status reports name the publishing machine's paths.
+            rm -rf site/fdroid/repo/status site/fdroid/archive/status
+          fi
 
       - uses: actions/configure-pages@v5
 
