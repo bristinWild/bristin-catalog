@@ -25,3 +25,6 @@
 [submodule "submodules/locobrain"]
 	path = submodules/locobrain
 	url = https://github.com/bristinWild/locobrain
+[submodule "submodules/lost-on-logos"]
+	path = submodules/lost-on-logos
+	url = https://github.com/bristinWild/lost-on-logos
