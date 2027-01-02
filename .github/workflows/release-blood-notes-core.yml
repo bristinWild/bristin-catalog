@@ -1,0 +1,23 @@
+name: Release blood_notes_core
+
+# The backend of Blood Notes, from the backend/ folder of the blood-notes
+# submodule. Release it before the app: the app depends on it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_build:
+        description: "Force build — replace the current published release if it has the same version."
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: ./.github/workflows/_release-module.yml
+    with:
+      module_path: submodules/blood-notes/backend
+      force_build: ${{ inputs.force_build }}
+    secrets: inherit

@@ -28,3 +28,6 @@
 [submodule "submodules/lost-on-logos"]
 	path = submodules/lost-on-logos
 	url = https://github.com/bristinWild/lost-on-logos
+[submodule "submodules/blood-notes"]
+	path = submodules/blood-notes
+	url = https://github.com/bristinWild/blood-notes
